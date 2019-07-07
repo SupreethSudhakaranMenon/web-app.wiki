@@ -5,9 +5,8 @@
 **4th July** - Explored the different technologies used in the web-app code-base and have gone through different links for getting thorough knowledge of RESTFul Services.   
 **5th July** - Continued going through the different links , also read through the API documentation.  
 **6th July** - Also , now i started developing the Feature Screen in web-app in angular 6.  
-**7th July** - Today , after completion of Feature Screen will start working on Development of configuration screen.  
-**8th July** - Will be adding respective modules of the screens in the main routing file of the app   (web-app
+**7th July** - Today , after completion of Feature Screen will start working on Development of configuration screen. Will be adding respective modules of the screens in the main routing file of the app   (web-app
 ->src->app->app.module.ts).  
-**9th July** -   
+**8th July** -   
 
 
