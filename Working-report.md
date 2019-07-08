@@ -7,6 +7,7 @@
 **6th July** - Also , now i started developing the Feature Screen in web-app in angular 6.  
 **7th July** - Today , after completion of Feature Screen will start working on Development of configuration screen. Will be adding respective modules of the screens in the main routing file of the app   (web-app
 ->src->app->app.module.ts).  
-**8th July** -   
+**8th July** - I have added the trial version of the Details page for both Characteristic and Configuration Screen in the web-app. This Details page is used to show the information filed in screens as per the User and will be also used for viewing it individually.  
+**9th July** - 
 
 
