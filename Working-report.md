@@ -8,6 +8,7 @@
 **7th July** - Today , after completion of Feature Screen will start working on Development of configuration screen. Will be adding respective modules of the screens in the main routing file of the app   (web-app
 ->src->app->app.module.ts).  
 **8th July** - I have added the trial version of the Details page for both Characteristic and Configuration Screen in the web-app. This Details page is used to show the information filed in screens as per the User and will be also used for viewing it individually.  
-**9th July** - 
+**9th July** - The Details page and both screens were updated by new features. In addition to the Buttons , also a Get button is also added which is used to redirect to details page of the respective Screen. In the Details page Active , Inactive and Create Buttons are also created but out of them only Create has the  provided redirection. The rest of them will be only functional if the data is loaded from the Feature and Characteristic Screens.  
+**10th July** -  
 
 
