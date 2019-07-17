@@ -12,6 +12,9 @@
 **10th July** - Going through the files which were used for connecting the web-app with the servers. ( *environment.ts* ).  
 **11th July** - I explored the various files used in the other forms of the web-app and also the back-end process of the code related to the forms.   
 **12th July** - I had locally installed fineract on my machine in Virtual Box and will try to install the web-app also in virtual box so that i can test it after writing my code. But after the installation of the web-app i was facing issues as in it failed to compile. Hope so it resolves soon.  
-**13th July** - 
+**13th July** - I had resolved the issue of the web-app on my machine. But suddenly after that i faced another issue with the fineract setup on my machine.  
+**14th July** - Now i am in a condition where one works the other doesn't and i am facing a lot of problems with this.   
+**15th,16th and 17th July** - These days i have spent only figuring out what were the issues and was trying to solve them and by today i will somehow complete.  
+**18th July** - 
 
 
