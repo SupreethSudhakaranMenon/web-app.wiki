@@ -15,6 +15,8 @@
 **13th July** - I had resolved the issue of the web-app on my machine. But suddenly after that i faced another issue with the fineract setup on my machine.  
 **14th July** - Now i am in a condition where one works the other doesn't and i am facing a lot of problems with this.   
 **15th,16th and 17th July** - These days i have spent only figuring out what were the issues and was trying to solve them and by today i will somehow complete.  
-**18th July** - 
-
+**18th July** - Successfully installed both web-app and fineract locally on ubuntu server in my machine.  
+**19th July**  - I needed to test the web-app locally with local fineract , but as of now i have done the test by taking staging server as the base api URL.  
+**20th July** - Today will try to get some demo data from the org. and also i have updated the work.  
+**21st July** -  
 
