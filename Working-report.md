@@ -20,5 +20,6 @@
 **20th July** - Today will try to get some demo data from the org. and also i have updated the work.  
 **21st July** - I have shifted the details page of both the screens in another dropdown and also started working on developing the third screen.  
 **22nd July** - Tried testing the web-app with locally installed fineract running on my machine , providing the baseApiUrl:http://localhost:8080/fineract-provider , was successful in signing in the app.  
-**23rd July** -  
+**23rd July** - Today , i have created the Criteria Screen in the UI . This allows for obtaining key values, some of the features could be from DB schema(requiring SQL) and some could be from an API(XML or JSON).     
+
 
