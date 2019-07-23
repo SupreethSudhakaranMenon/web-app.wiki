@@ -18,5 +18,7 @@
 **18th July** - Successfully installed both web-app and fineract locally on ubuntu server in my machine.  
 **19th July**  - I needed to test the web-app locally with local fineract , but as of now i have done the test by taking staging server as the base api URL.  
 **20th July** - Today will try to get some demo data from the org. and also i have updated the work.  
-**21st July** -  
+**21st July** - I have shifted the details page of both the screens in another dropdown and also started working on developing the third screen.  
+**22nd July** - Tried testing the web-app with locally installed fineract running on my machine , providing the baseApiUrl:http://localhost:8080/fineract-provider , was successful in signing in the app.  
+**23rd July** -  
 
