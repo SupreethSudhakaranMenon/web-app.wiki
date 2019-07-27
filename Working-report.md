@@ -23,6 +23,6 @@
 **23rd July** - Today , i have created the Criteria Screen in the UI . This allows for obtaining key values, some of the features could be from DB schema(requiring SQL) and some could be from an API(XML or JSON).  
 **24th July** - Gone through different sub-folders used for different modules in web-app and fineract.   
 **25th July** - Today , i had a successful move on debugging the application. It was not easy though  took a ton of time also i would like to create a documentation for that and will send it across the community.  
-**26th July** - 
-
+**26th July** - I tried accessing different pages by setting the breakpoints and also tested some of the API. But was stuck when accessing the list of journal entries , getting an error message "Full authentication is required to access this feature".  
+**27th July** - 
 
