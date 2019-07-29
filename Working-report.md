@@ -25,5 +25,5 @@
 **25th July** - Today , i had a successful move on debugging the application. It was not easy though  took a ton of time also i would like to create a documentation for that and will send it across the community.  
 **26th July** - I tried accessing different pages by setting the breakpoints and also tested some of the API. But was stuck when accessing the list of journal entries , getting an error message "Full authentication is required to access this feature".  
 **27th July** - Will set up the DB Tables for the first two screens.  
-**28th July** - 
+**29th July** - I have gone through the different MVC architecture used in the backend code for writing API's.  
 
