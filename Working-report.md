@@ -26,4 +26,6 @@
 **26th July** - I tried accessing different pages by setting the breakpoints and also tested some of the API. But was stuck when accessing the list of journal entries , getting an error message "Full authentication is required to access this feature".  
 **27th July** - Will set up the DB Tables for the first two screens.  
 **29th July** - I have gone through the different MVC architecture used in the backend code for writing API's.  
-
+**30th July** - Worked on developing the Criteria details page for the UI.   
+**31st July** - I was working with the API's and also created some basic API and tested in Fineract. I faced some issues here and also in the Postman there was an error message. Will try to get it resolved and also clean up my git.    
+**1st Aug** - By now , i shall start developing the Fourth Screen.    
