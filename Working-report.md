@@ -28,4 +28,6 @@
 **29th July** - I have gone through the different MVC architecture used in the backend code for writing API's.  
 **30th July** - Worked on developing the Criteria details page for the UI.   
 **31st July** - I was working with the API's and also created some basic API and tested in Fineract. I faced some issues here and also in the Postman there was an error message. Will try to get it resolved and also clean up my git.    
-**1st Aug** - By now , i shall start developing the Fourth Screen.    
+**1st Aug** - By now , i shall start developing the Fourth Screen.  
+**2nd Aug** - I have developed the Fourth Screen. Partial functionality for the screen should be done once it is linked with the Backend.  
+**3rd Aug** - 
