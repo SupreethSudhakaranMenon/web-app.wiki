@@ -66,4 +66,8 @@
 **31st July** - I was working with the API's and also created some basic API and tested in Fineract. I faced some issues here and also in the Postman there was an error message. Will try to get it resolved and also clean up my git.    
 **1st Aug** - By now , i shall start developing the Fourth Screen.  
 **2nd Aug** - I have developed the Fourth Screen. Partial functionality for the screen should be done once it is linked with the Backend.  
-**3rd Aug** - 
+**3rd Aug** - Had a discussion with the mentor regarding the further improvements in the UI. There are some extra features to be added.  
+**4th Aug** - Added the new features to the screens.  
+**5th Aug** - Tested the Basic Hello World API in both Browser and Postman. It was a successful one,.  
+**6th Aug** - Will try to continue my work by extending the API to CRUD application for the Screens  
+**7th Aug** -    
