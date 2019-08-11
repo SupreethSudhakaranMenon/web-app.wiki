@@ -60,7 +60,7 @@
 **24th July** - Gone through different sub-folders used for different modules in web-app and fineract.   
 **25th July** - Today , i had a successful move on debugging the application. It was not easy though  took a ton of time also i would like to create a documentation for that and will send it across the community.  
 **26th July** - I tried accessing different pages by setting the breakpoints and also tested some of the API. But was stuck when accessing the list of journal entries , getting an error message "Full authentication is required to access this feature".  
-**27th July** - Will set up the DB Tables for the first two screens.  
+**27th July** - Will set up the DB Tables for the first screen.  
 **29th July** - I have gone through the different MVC architecture used in the backend code for writing API's.  
 **30th July** - Worked on developing the Criteria details page for the UI.   
 **31st July** - I was working with the API's and also created some basic API and tested in Fineract. I faced some issues here and also in the Postman there was an error message. Will try to get it resolved and also clean up my git.    
@@ -70,4 +70,8 @@
 **4th Aug** - Added the new features to the screens.  
 **5th Aug** - Tested the Basic Hello World API in both Browser and Postman. It was a successful one,.  
 **6th Aug** - Will try to continue my work by extending the API to CRUD application for the Screens  
-**7th Aug** -    
+**7th Aug** - The DB table for the second screen was also set and pushed into the branch. It can also be altered further as per the conditions prevailing then.  
+**8th Aug** - Different folders required for the Backend support such as api, data, domain, handler, service were also included.    
+**9th Aug** -  ApiResource, Data, FeatureScreenClass, CreateFeatureScreenCommandHandler and FeatureScreenWritePlatformService files are added.  
+**10th Aug** - I went through some of the topics required for further development of the code such as Bean, Beancontent, DependencyInjection, IoC Container.   
+**11th Aug** -   
