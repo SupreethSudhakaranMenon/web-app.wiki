@@ -74,5 +74,5 @@
 **8th Aug** - Different folders required for the Backend support such as api, data, domain, handler, service were also included.    
 **9th Aug** -  ApiResource, Data, FeatureScreenClass, CreateFeatureScreenCommandHandler and FeatureScreenWritePlatformService files are added.  
 **10th Aug** - I went through some of the topics required for further development of the code such as Bean, Beancontent, DependencyInjection, IoC Container.   
-**11th Aug to 21st Aug** - Continued to write the Backend code also my college work had started so there was much little time i have given.  
+**11th Aug to 21st Aug** - Continued to write the Backend code also my college work had started so there was much lesser time i have given.  
   
